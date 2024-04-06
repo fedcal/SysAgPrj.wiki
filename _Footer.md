@@ -1,6 +1,9 @@
-<head>
-    <link rel="stylesheet" type="text/css" href="style.css">
-</head>
+<style>
+    .footer{
+    color:blue;
+    background-color: red;
+}
+</style>
 
 <div class ="footer">
 Federico Calò
