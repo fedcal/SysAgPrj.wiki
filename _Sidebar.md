@@ -1,2 +1,0 @@
-- [Home](home.md)
-- [Scaricare Il progetto](ScaricareIlProgetto.md)
