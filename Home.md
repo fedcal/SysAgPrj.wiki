@@ -1,3 +1,4 @@
+[Sidebar](_Sidebar.md)
 # Home 🏠 
 
 Benvenuti nella wiki del progetto di Sistemi ad Agenti! 🎊 
